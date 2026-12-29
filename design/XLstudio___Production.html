@@ -1,0 +1,604 @@
+<!DOCTYPE html><html lang="zh-CN" class="dark scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>XLstudio — Production</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="447e53ada21f57e9===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#FFFFFF',
+        'light-primary': '#141416',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#E4E4E7',
+        'light-on-primary-container': '#141416',
+        'light-secondary': '#52525B',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#F4F4F5',
+        'light-on-secondary-container': '#18181B',
+        'light-error': '#52525B',
+        'light-on-error': '#FFFFFF',
+        'light-background': '#FFFFFF',
+        'light-on-background': '#141416',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#F4F4F5',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FAFAFA',
+        'light-surface-container': '#F4F4F5',
+        'light-surface-container-high': '#E4E4E7',
+        'light-surface-container-highest': '#D4D4D8',
+        'light-on-surface': '#141416',
+        'light-on-surface-variant': '#52525B',
+        'light-outline': '#71717A',
+        'light-outline-variant': '#E4E4E7',
+        'dark-primary': '#FFFFFF',
+        'dark-on-primary': '#0E0E10',
+        'dark-primary-container': '#27272A',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#D4D4D8',
+        'dark-on-secondary': '#141416',
+        'dark-secondary-container': '#1E1E22',
+        'dark-on-secondary-container': '#E4E4E7',
+        'dark-error': '#D4D4D8',
+        'dark-on-error': '#141416',
+        'dark-background': '#0E0E10',
+        'dark-on-background': '#FFFFFF',
+        'dark-surface': '#0E0E10',
+        'dark-surface-dim': '#09090B',
+        'dark-surface-bright': '#27272A',
+        'dark-surface-container-lowest': '#09090B',
+        'dark-surface-container-low': '#141417',
+        'dark-surface-container': '#1A1A1E',
+        'dark-surface-container-high': '#222227',
+        'dark-surface-container-highest': '#2C2C32',
+        'dark-on-surface': '#FFFFFF',
+        'dark-on-surface-variant': '#A1A1AA',
+        'dark-outline': '#71717A',
+        'dark-outline-variant': '#2A2A2E',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin': '24px',
+        'page-margin-desktop': '48px',
+      },
+      fontFamily: {
+        'display': ['"Noto Sans SC"', 'sans-serif'],
+        'latin': ['"Microsoft YaHei"', '"微软雅黑"', 'sans-serif'],
+        'headline': ['"Noto Sans SC"', 'sans-serif'],
+        'title': ['"Noto Sans SC"', 'sans-serif'],
+        'body': ['"Noto Sans SC"', 'sans-serif'],
+        'label': ['"Noto Sans SC"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '68px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'latin-lg': ['52px', { lineHeight: '60px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'latin-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg': ['36px', { lineHeight: '46px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'media-hover': '350ms',
+        'panel-enter': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'media-hover': '0ms',
+        'panel-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'media-hover': 'cubic-bezier(0.2, 0, 0, 1)',
+        'panel-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <style>
+    [hidden] { display: none !important; }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body class="min-w-[375px] bg-light-surface dark:bg-dark-surface-dim text-light-on-surface dark:text-dark-on-surface font-latin antialiased selection:bg-dark-primary selection:text-dark-on-primary">
+  <div class="min-h-screen min-w-[375px] flex flex-col">
+
+    <!-- 固定顶部透明渐变导航（与 Work 首页一致，Production 为当前选中态） -->
+    <header class="fixed top-0 left-0 z-40 w-full min-w-[375px] h-[64px] sm:h-[88px] px-4 sm:px-[30px] flex items-center justify-between gap-2 bg-gradient-to-b from-dark-surface-dim/80 to-transparent">
+      <a href="../xlstudio-home-desktop/XLstudioHomeDesktop.html" class="font-latin text-[17px] sm:text-[19px] font-bold tracking-[-0.06em] text-dark-primary whitespace-nowrap shrink-0" data-design-text-token="title-lg">
+        XLstudio
+      </a>
+
+      <nav aria-label="Main navigation" class="flex items-center gap-1 sm:gap-[8px] shrink-0">
+        <a href="../xlstudio-home-desktop/XLstudioHomeDesktop.html" data-nav-link="work" class="font-latin text-[11px] sm:text-[12px] whitespace-nowrap text-dark-secondary hover:bg-dark-primary/15 px-2.5 sm:px-[15px] py-1 sm:py-[5px] rounded-full transition-colors duration-state-change">
+          Work
+        </a>
+        <a href="#top" data-nav-link="production" aria-current="page" class="font-latin text-[11px] sm:text-[12px] whitespace-nowrap text-dark-primary bg-dark-surface-container-high px-2.5 sm:px-[15px] py-1 sm:py-[5px] rounded-full transition-colors duration-state-change">
+          Production
+        </a>
+        <a href="#contact" data-nav-link="about" class="font-latin text-[11px] sm:text-[12px] whitespace-nowrap text-dark-secondary hover:bg-dark-primary/15 px-2.5 sm:px-[15px] py-1 sm:py-[5px] rounded-full transition-colors duration-state-change">
+          About
+        </a>
+        <a href="#contact" data-nav-link="contact" class="font-latin text-[11px] sm:text-[12px] whitespace-nowrap text-dark-primary border border-dark-primary/80 hover:bg-dark-primary hover:text-dark-on-primary px-2.5 sm:px-[15px] py-1 sm:py-[5px] rounded-full transition-colors duration-state-change">
+          Contact
+        </a>
+      </nav>
+    </header>
+
+    <main id="top" class="flex-1 pt-[140px] sm:pt-[200px]">
+      <!-- 顶部静态宣言文字容器（主语灰色处理，其余文字白色） -->
+      <section aria-label="Production manifesto" class="px-4 sm:px-[30px] pb-[80px] sm:pb-[120px]">
+        <p id="manifesto-text" class="w-full font-latin text-[24px] sm:text-[38px] lg:text-[46px] leading-[1.24] tracking-tight text-dark-primary">
+          <span class="text-dark-on-surface-variant">We</span> believe that <span class="text-dark-on-surface-variant">people</span> grow through continuous exploration and action. <span class="text-dark-on-surface-variant">The pursuit of a better life</span> gives us something to reach for, while <span class="text-dark-on-surface-variant">uncertainty and challenge</span> keep us moving forward. Rather than remain in the planning stage, <span class="text-dark-on-surface-variant">we</span> choose to begin now, give our best to the work at hand, and move step by step toward what’s possible.
+        </p>
+      </section>
+
+      <!-- 竖向大容器：随机散布作品图片与动效视频（可重叠、极慢速游走漂浮、支持点击置顶与手动拖拽） -->
+      <section id="scattered-gallery" aria-label="Scattered production gallery" class="relative isolate z-0 w-full overflow-hidden px-4 sm:px-0 pb-[96px] sm:pb-0 sm:h-[1760px] flex flex-col gap-10 sm:block">
+
+        <!-- 作品图 01（左下偏左上方竖版空间模型） -->
+        <figure class="float-item z-10 sm:absolute sm:left-[30px] sm:top-[20px] sm:w-[29%] group will-change-transform select-none sm:cursor-grab sm:active:cursor-grabbing sm:touch-none">
+          <div class="w-full aspect-[3/4] overflow-hidden bg-dark-surface-container-low">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBi2L_QRS_Zg3kytNT7ojDmlScCmw-wsJ8sTJqRPGI-WT6CTce09HLC5XVWvMc4Db7rXNNHXulrbr8l9H_a2gVWEdDvMIv8sC30U_Qg5oS-6hcvD5VcSrWx03ZlUt6lzx54QpCj41xAVwR73Dtx6_nSAKgfIf1Lmz275YcabU0g8bCitA5iD7imR-aLj7SFX2CQqD4QoqpM8b8-KokFcoY_9oR9WOG0MqUha20BUmXUb05kSsIYQ74YBJ3Incc" alt="Spatial Plinth Study — Monochrome Concrete" draggable="false" class="w-full h-full object-cover pointer-events-none group-hover:scale-[1.03] transition-transform duration-media-hover ease-media-hover" data-stitch-original-src="aacf52d3714018a6===../../images/prod_spatial_model.jpg">
+          </div>
+          <figcaption class="mt-2 flex items-center justify-between font-latin text-[11px] text-dark-on-surface-variant">
+            <span>01 / Spatial Plinth Study</span>
+            <span>2026</span>
+          </figcaption>
+        </figure>
+
+        <!-- 动效视频 01（右上方实时动态网格序列） -->
+        <figure class="float-item z-20 sm:absolute sm:right-[48px] sm:top-[110px] sm:w-[39%] group will-change-transform select-none sm:cursor-grab sm:active:cursor-grabbing sm:touch-none">
+          <div role="button" tabindex="0" data-motion-toggle="1" class="relative w-full aspect-[16/10] overflow-hidden bg-dark-surface-container-low border border-dark-outline-variant/70">
+            <canvas id="motion-canvas-1" class="w-full h-full block pointer-events-none"></canvas>
+            <div class="absolute bottom-3 left-3 right-3 flex items-center justify-between font-latin text-[11px] text-dark-primary pointer-events-none">
+              <span>MOTION 01 — KINETIC GRID</span>
+              <span id="motion-status-1" class="text-dark-on-surface-variant">PLAYING</span>
+            </div>
+          </div>
+        </figure>
+
+        <!-- 作品图 02（中段偏中品牌包装） -->
+        <figure class="float-item z-30 sm:absolute sm:left-[36%] sm:top-[470px] sm:w-[28%] group will-change-transform select-none sm:cursor-grab sm:active:cursor-grabbing sm:touch-none">
+          <div class="w-full aspect-[4/3] overflow-hidden bg-dark-surface-container-low">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCg91v1ylwPmIYAKdmHFdKz0EPtXBSSJFZFARnNX4k774Y8nxwvkKioFOCY571B0jcdadZNf14cU06DXafzOa6ODNA2bB7xZ2P9Q0bF5QPYQASMMe7AkptZnY8Tr3gdWW8YnHvIzQF4PQS_J3OgqR_mm0UfHmH94R5xdQ8xumHBLgU-2pdZKMALn799r2RM5yumKOmeIRC0xHV0AohtUL_uoFRF7nreuY20N3uZKypb4Mg92uab174azKm4YYyi" alt="Monolith Paper &amp; Packaging Prototype" draggable="false" class="w-full h-full object-cover pointer-events-none group-hover:scale-[1.03] transition-transform duration-media-hover ease-media-hover" data-stitch-original-src="ee8fc3015b9f7f93===../../images/work_brand_identity.jpg">
+          </div>
+          <figcaption class="mt-2 flex items-center justify-between font-latin text-[11px] text-dark-on-surface-variant">
+            <span>02 / Tactile Paper System</span>
+            <span>2026</span>
+          </figcaption>
+        </figure>
+
+        <!-- 作品图 03（中段偏左工业器物） -->
+        <figure class="float-item z-20 sm:absolute sm:left-[44px] sm:top-[820px] sm:w-[33%] group will-change-transform select-none sm:cursor-grab sm:active:cursor-grabbing sm:touch-none">
+          <div class="w-full aspect-[4/3] overflow-hidden bg-dark-surface-container-low">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCKUYOpDzaHOOxvAVW4dZUg2UYjnI34xUPjqT0FNc-J9s7AQZ0ZusoJoHuhFZp84-ss-Iv2MaKb54PGLy4QL3XZt0j-zY9q3sbzLakOJHpOOHATUxsId-ZKNgbrfLx0PxzzOiIYQ5fUN9R8uGauqN_h3rim-sEwhwrUWAgFJXWqpjUPj9wSND-9C_OUNH1lsworqVGY_tIZGE6skFXDP4oaJ2fmCvEJZorNfYtm4ikfEPXOzGHATSnljL7_Pck" alt="Anodized Aluminum Objects &amp; Swatches" draggable="false" class="w-full h-full object-cover pointer-events-none group-hover:scale-[1.03] transition-transform duration-media-hover ease-media-hover" data-stitch-original-src="f047ed80a5f81556===../../images/prod_kinetic_object.jpg">
+          </div>
+          <figcaption class="mt-2 flex items-center justify-between font-latin text-[11px] text-dark-on-surface-variant">
+            <span>03 / Anodized Object Series</span>
+            <span>2025</span>
+          </figcaption>
+        </figure>
+
+        <!-- 动效视频 02（中段偏右声学波动与几何韵律） -->
+        <figure class="float-item z-10 sm:absolute sm:right-[30px] sm:top-[760px] sm:w-[26%] group will-change-transform select-none sm:cursor-grab sm:active:cursor-grabbing sm:touch-none">
+          <div role="button" tabindex="0" data-motion-toggle="2" class="relative w-full aspect-square overflow-hidden bg-dark-surface-container-low border border-dark-outline-variant/70">
+            <canvas id="motion-canvas-2" class="w-full h-full block pointer-events-none"></canvas>
+            <div class="absolute bottom-3 left-3 right-3 flex items-center justify-between font-latin text-[11px] text-dark-primary pointer-events-none">
+              <span>MOTION 02 — ACOUSTIC WAVE</span>
+              <span id="motion-status-2" class="text-dark-on-surface-variant">PLAYING</span>
+            </div>
+          </div>
+        </figure>
+
+        <!-- 作品图 04（下段居中偏左出版画册） -->
+        <figure class="float-item z-20 sm:absolute sm:left-[18%] sm:top-[1260px] sm:w-[44%] group will-change-transform select-none sm:cursor-grab sm:active:cursor-grabbing sm:touch-none">
+          <div class="w-full aspect-[16/9] overflow-hidden bg-dark-surface-container-low">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAsY1rMmfIxS_jijLZAQyTWH7IZ7iETgAOmIM86wVq69Pw1AqXEm-CzdEx_f-Zq8gkzIZQPnDBg5NfEls2Ri35-KEGTDn8yUhY-1PhZIeEu-9G5L8qjPh4G2cuieIhiFUp53R_x689gHbrqYaRg3yM-jRG9D4cCudfPcHXwA3JRS8pRRgTrlzj7E-Dzi_XVKGMe-EiQFG_VoLy02-s_hyZkQph7a4BZ3IH4zwvXiU3F-dtRK8mPk71Mb-0fU9ZV-A" alt="Void Monograph Spread" draggable="false" class="w-full h-full object-cover pointer-events-none group-hover:scale-[1.03] transition-transform duration-media-hover ease-media-hover" data-stitch-original-src="75090cff000dab8a===../../images/work_print_editorial.jpg">
+          </div>
+          <figcaption class="mt-2 flex items-center justify-between font-latin text-[11px] text-dark-on-surface-variant">
+            <span>04 / Void Monograph Edition</span>
+            <span>2025</span>
+          </figcaption>
+        </figure>
+
+        <!-- 作品图 05（下段偏右丝网海报） -->
+        <figure class="float-item z-30 sm:absolute sm:right-[48px] sm:top-[1360px] sm:w-[26%] group will-change-transform select-none sm:cursor-grab sm:active:cursor-grabbing sm:touch-none">
+          <div class="w-full aspect-[4/3] overflow-hidden bg-dark-surface-container-low">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAIb0ZZqVHP1nmVT6s45xhsJjJdzRZofQXnnRw2gFTrmNggWK2_bk6cZJrd2f1C3D6PyQUXHjAcezQG3eWiPH5r77RaFtSp6gkzjJP9cBRc6YHtD2nY6MPxqNuve4BDdN7Hdtf-d3tUKImrqodQB1F_qIA2228eZeiXrmt3_a2zimSgU1UHMbsLnTlA5-bxQq-t6_rv1_JozHrJ_i3FKi_2X_YirObZoRWyjBmMSnbcNAVN_cwiFDcNvz-qAic" alt="Sound Museum Silkscreen Series" draggable="false" class="w-full h-full object-cover pointer-events-none group-hover:scale-[1.03] transition-transform duration-media-hover ease-media-hover" data-stitch-original-src="336d89dfc4997d9f===../../images/work_visual_system.jpg">
+          </div>
+          <figcaption class="mt-2 flex items-center justify-between font-latin text-[11px] text-dark-on-surface-variant">
+            <span>05 / Silkscreen Archive</span>
+            <span>2024</span>
+          </figcaption>
+        </figure>
+
+      </section>
+    </main>
+
+    <!-- 前往作品页导流栏（顶部白色粗实线，与下方 Get in touch 保持相同纵向间隔） -->
+    <section aria-label="Project navigation" class="mx-4 sm:mx-[30px] pt-[6px] pb-[96px] sm:pb-[160px] border-t-2 border-dark-primary">
+      <div class="flex items-end pt-[24px]">
+        <a href="../xlstudio-home-desktop/XLstudioHomeDesktop.html" class="font-latin whitespace-nowrap text-[20px] sm:text-[34px] lg:text-[40px] leading-[1.05] tracking-tight text-dark-primary hover:text-dark-on-surface-variant transition-colors duration-state-change">
+          Get to our project →
+        </a>
+      </div>
+    </section>
+
+    <!-- 底部联系区（与 Work 首页一致） -->
+    <footer id="contact" class="mx-4 sm:mx-[30px] pt-[6px] pb-0 border-t-2 border-dark-primary text-[12px]">
+      <div class="flex flex-nowrap justify-between items-end gap-4 pt-[24px]">
+        <a href="../xlstudio-home-desktop/XLstudioHomeDesktop.html" class="font-latin whitespace-nowrap text-[20px] sm:text-[34px] lg:text-[40px] leading-[1.05] tracking-tight text-dark-primary hover:text-dark-on-surface-variant transition-colors duration-state-change">
+          Get in touch →
+        </a>
+        <button id="copy-email-btn" type="button" class="font-latin whitespace-nowrap text-[20px] sm:text-[34px] lg:text-[40px] leading-[1.05] tracking-tight text-dark-primary underline underline-offset-8 decoration-1 hover:text-dark-on-surface-variant transition-colors duration-state-change">
+          <span id="copy-email-label">hi@xlstudio.design</span>
+        </button>
+      </div>
+    </footer>
+
+    <!-- 页面底部版权与社交栏（与上方联系区保持固定间距） -->
+    <div class="w-full min-w-[375px] px-4 sm:px-[30px] pt-[96px] sm:pt-[160px] pb-[24px] flex justify-between items-end gap-4 text-dark-primary text-[16px] sm:text-[28px] leading-none">
+      <span class="font-latin whitespace-nowrap">© XLstudio 2026</span>
+      <div class="flex items-end gap-4 sm:gap-[24px] shrink-0">
+        <a href="#top" class="font-latin whitespace-nowrap text-dark-primary hover:text-dark-on-surface-variant transition-colors duration-state-change">Instagram</a>
+        <a href="#contact" class="font-latin whitespace-nowrap text-dark-primary hover:text-dark-on-surface-variant transition-colors duration-state-change">Get in touch</a>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    (function () {
+      var copyBtn = document.getElementById('copy-email-btn');
+      var copyLabel = document.getElementById('copy-email-label');
+      copyBtn.addEventListener('click', function () {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText('hi@xlstudio.design').catch(function () {});
+        }
+        copyLabel.textContent = 'Copied — hi@xlstudio.design';
+        setTimeout(function () {
+          copyLabel.textContent = 'hi@xlstudio.design';
+        }, 2000);
+      });
+
+      var reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var state = { 1: !reducedMotion, 2: !reducedMotion };
+
+      var manifestoEl = document.getElementById('manifesto-text');
+      function startManifestoTypewriter() {
+        if (!manifestoEl || manifestoEl.dataset.typedInit) return;
+        manifestoEl.dataset.typedInit = '1';
+
+        var reservedH = manifestoEl.offsetHeight;
+        if (reservedH > 0) {
+          manifestoEl.style.minHeight = reservedH + 'px';
+        }
+
+        var chars = [];
+        var childNodes = Array.prototype.slice.call(manifestoEl.childNodes);
+        childNodes.forEach(function (node) {
+          if (node.nodeType === 3) {
+            var text = node.nodeValue.replace(/\s+/g, ' ');
+            var frag = document.createDocumentFragment();
+            for (var i = 0; i < text.length; i++) {
+              var s = document.createElement('span');
+              s.textContent = text[i];
+              s.style.display = 'none';
+              frag.appendChild(s);
+              chars.push({ el: s, ch: text[i] });
+            }
+            manifestoEl.replaceChild(frag, node);
+          } else if (node.nodeType === 1) {
+            var innerText = node.textContent;
+            node.textContent = '';
+            for (var j = 0; j < innerText.length; j++) {
+              var cs = document.createElement('span');
+              cs.textContent = innerText[j];
+              cs.style.display = 'none';
+              node.appendChild(cs);
+              chars.push({ el: cs, ch: innerText[j] });
+            }
+          }
+        });
+
+        var cursor = document.createElement('span');
+        cursor.setAttribute('aria-hidden', 'true');
+        cursor.className = 'inline-block w-[0.07em] h-[0.86em] bg-dark-primary align-baseline ml-[2px] animate-pulse';
+        manifestoEl.appendChild(cursor);
+
+        var idx = 0;
+        function typeNext() {
+          if (idx >= chars.length) {
+            setTimeout(function () {
+              if (cursor.parentNode) cursor.parentNode.removeChild(cursor);
+            }, 900);
+            return;
+          }
+          var item = chars[idx];
+          item.el.style.display = '';
+          if (item.el.parentNode) {
+            item.el.parentNode.insertBefore(cursor, item.el.nextSibling);
+          }
+          idx += 1;
+          var delay = 22;
+          if (item.ch === '.') delay = 150;
+          else if (item.ch === ',') delay = 75;
+          setTimeout(typeNext, delay);
+        }
+
+        setTimeout(typeNext, 120);
+      }
+
+      if (document.readyState === 'complete') {
+        requestAnimationFrame(startManifestoTypewriter);
+      } else {
+        window.addEventListener('load', function () {
+          requestAnimationFrame(startManifestoTypewriter);
+        });
+      }
+
+      function setupCanvas(id) {
+        var canvas = document.getElementById(id);
+        if (!canvas) return null;
+        var rect = canvas.getBoundingClientRect();
+        var dpr = window.devicePixelRatio || 1;
+        canvas.width = Math.max(300, Math.floor(rect.width * dpr));
+        canvas.height = Math.max(200, Math.floor(rect.height * dpr));
+        return canvas;
+      }
+
+      var c1 = setupCanvas('motion-canvas-1');
+      var c2 = setupCanvas('motion-canvas-2');
+      var t = 0;
+
+      function drawMotion1() {
+        if (!c1) return;
+        var ctx = c1.getContext('2d');
+        var w = c1.width;
+        var h = c1.height;
+        ctx.fillStyle = '#141417';
+        ctx.fillRect(0, 0, w, h);
+
+        var cols = 12;
+        var pad = w * 0.08;
+        var usableW = w - pad * 2;
+        for (var i = 0; i < cols; i++) {
+          var x = pad + (usableW / (cols - 1)) * i;
+          var wave = Math.sin(t * 0.035 + i * 0.55);
+          var barH = (h * 0.52) * (0.3 + 0.7 * (wave * 0.5 + 0.5));
+          var y = (h - barH) * 0.45;
+          ctx.fillStyle = i % 3 === 0 ? '#FFFFFF' : '#71717A';
+          ctx.fillRect(x - 2, y, 4, barH);
+        }
+      }
+
+      function drawMotion2() {
+        if (!c2) return;
+        var ctx = c2.getContext('2d');
+        var w = c2.width;
+        var h = c2.height;
+        ctx.fillStyle = '#141417';
+        ctx.fillRect(0, 0, w, h);
+
+        var cx = w / 2;
+        var cy = h * 0.46;
+        var rings = 7;
+        for (var r = 1; r <= rings; r++) {
+          var radius = (Math.min(w, h) * 0.055) * r + Math.sin(t * 0.04 - r * 0.6) * 8;
+          ctx.beginPath();
+          ctx.arc(cx, cy, Math.max(4, radius), 0, Math.PI * 2);
+          ctx.strokeStyle = r === 4 ? '#FFFFFF' : '#52525B';
+          ctx.lineWidth = r === 4 ? 2.5 : 1.2;
+          ctx.stroke();
+        }
+      }
+
+      var galleryEl = document.getElementById('scattered-gallery');
+      var floatItems = [];
+      var floatInitialized = false;
+      var topZ = 30;
+      var activeDrag = null;
+      var suppressNextClick = false;
+
+      function bringToTop(el) {
+        topZ += 1;
+        el.style.zIndex = String(topZ);
+      }
+
+      function initFloatItems() {
+        if (floatInitialized || !galleryEl || window.innerWidth < 640) return;
+        floatInitialized = true;
+        floatItems = Array.prototype.slice.call(document.querySelectorAll('.float-item')).map(function (el) {
+          var startX = el.offsetLeft;
+          var startY = el.offsetTop;
+          var angle = Math.random() * Math.PI * 2;
+          var speed = 0.075 + Math.random() * 0.045;
+          el.style.left = '0px';
+          el.style.top = '0px';
+          el.style.right = 'auto';
+          el.style.transform = 'translate3d(' + startX + 'px, ' + startY + 'px, 0)';
+          var item = {
+            el: el,
+            paused: false,
+            dragging: false,
+            x: startX,
+            y: startY,
+            angle: angle,
+            speed: speed,
+            turnDrift: (Math.random() - 0.5) * 0.0025
+          };
+          el.addEventListener('mouseenter', function () { item.paused = true; });
+          el.addEventListener('mouseleave', function () { item.paused = false; });
+          el.addEventListener('pointerdown', function (e) {
+            if (e.button !== undefined && e.button !== 0) return;
+            bringToTop(el);
+            item.dragging = true;
+            activeDrag = {
+              item: item,
+              startClientX: e.clientX,
+              startClientY: e.clientY,
+              origX: item.x,
+              origY: item.y,
+              moved: false
+            };
+          });
+          el.addEventListener('click', function () {
+            bringToTop(el);
+          });
+          return item;
+        });
+      }
+
+      window.addEventListener('pointermove', function (e) {
+        if (!activeDrag || !galleryEl) return;
+        var dx = e.clientX - activeDrag.startClientX;
+        var dy = e.clientY - activeDrag.startClientY;
+        if (Math.abs(dx) > 4 || Math.abs(dy) > 4) {
+          activeDrag.moved = true;
+        }
+        var maxX = Math.max(0, galleryEl.clientWidth - activeDrag.item.el.offsetWidth);
+        var maxY = Math.max(0, galleryEl.clientHeight - activeDrag.item.el.offsetHeight);
+        var nx = Math.min(maxX, Math.max(0, activeDrag.origX + dx));
+        var ny = Math.min(maxY, Math.max(0, activeDrag.origY + dy));
+        activeDrag.item.x = nx;
+        activeDrag.item.y = ny;
+        activeDrag.item.el.style.transform = 'translate3d(' + nx.toFixed(2) + 'px, ' + ny.toFixed(2) + 'px, 0)';
+      });
+
+      function endDrag() {
+        if (!activeDrag) return;
+        if (activeDrag.moved) {
+          suppressNextClick = true;
+          setTimeout(function () { suppressNextClick = false; }, 0);
+        }
+        activeDrag.item.dragging = false;
+        activeDrag = null;
+      }
+
+      window.addEventListener('pointerup', endDrag);
+      window.addEventListener('pointercancel', endDrag);
+
+      if (document.readyState === 'complete') {
+        requestAnimationFrame(initFloatItems);
+      } else {
+        window.addEventListener('load', function () {
+          requestAnimationFrame(initFloatItems);
+        });
+      }
+
+      function updateFloatItems() {
+        if (!galleryEl || window.innerWidth < 640 || !floatItems.length) return;
+        var gw = galleryEl.clientWidth;
+        var gh = galleryEl.clientHeight;
+        for (var i = 0; i < floatItems.length; i++) {
+          var f = floatItems[i];
+          if (f.paused || f.dragging) continue;
+          if (Math.random() < 0.012) {
+            f.turnDrift = (Math.random() - 0.5) * 0.0025;
+          }
+          f.angle += f.turnDrift;
+          var vx = Math.cos(f.angle) * f.speed;
+          var vy = Math.sin(f.angle) * f.speed;
+          f.x += vx;
+          f.y += vy;
+
+          var maxX = Math.max(0, gw - f.el.offsetWidth);
+          var maxY = Math.max(0, gh - f.el.offsetHeight);
+
+          if (f.x <= 0) {
+            f.x = 0;
+            f.angle = Math.PI - f.angle;
+          } else if (f.x >= maxX) {
+            f.x = maxX;
+            f.angle = Math.PI - f.angle;
+          }
+
+          if (f.y <= 0) {
+            f.y = 0;
+            f.angle = -f.angle;
+          } else if (f.y >= maxY) {
+            f.y = maxY;
+            f.angle = -f.angle;
+          }
+
+          f.el.style.transform = 'translate3d(' + f.x.toFixed(2) + 'px, ' + f.y.toFixed(2) + 'px, 0)';
+        }
+      }
+
+      function loop() {
+        if (state[1]) drawMotion1();
+        if (state[2]) drawMotion2();
+        updateFloatItems();
+        t += 1;
+        requestAnimationFrame(loop);
+      }
+
+      drawMotion1();
+      drawMotion2();
+      requestAnimationFrame(loop);
+
+      document.querySelectorAll('[data-motion-toggle]').forEach(function (el) {
+        var idx = el.getAttribute('data-motion-toggle');
+        var statusEl = document.getElementById('motion-status-' + idx);
+        if (statusEl && !state[idx]) statusEl.textContent = 'PAUSED';
+        function toggle() {
+          state[idx] = !state[idx];
+          if (statusEl) statusEl.textContent = state[idx] ? 'PLAYING' : 'PAUSED';
+        }
+        el.addEventListener('click', function () {
+          if (suppressNextClick) return;
+          toggle();
+        });
+        el.addEventListener('keydown', function (e) {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            toggle();
+          }
+        });
+      });
+
+      window.addEventListener('resize', function () {
+        c1 = setupCanvas('motion-canvas-1');
+        c2 = setupCanvas('motion-canvas-2');
+        drawMotion1();
+        drawMotion2();
+      });
+    })();
+  </script>
+
+</body></html>

@@ -1,0 +1,6 @@
+{
+  "name": "XLstudio",
+  "description": "Independent monochrome design studio portfolio showcasing brand identity, exhibition direction, spatial systems, and tactile production.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

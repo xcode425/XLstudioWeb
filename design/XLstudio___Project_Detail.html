@@ -1,0 +1,545 @@
+<!DOCTYPE html><html lang="zh-CN" class="dark scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>XLstudio — Project Detail</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="447e53ada21f57e9===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#FFFFFF',
+        'light-primary': '#141416',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#E4E4E7',
+        'light-on-primary-container': '#141416',
+        'light-secondary': '#52525B',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#F4F4F5',
+        'light-on-secondary-container': '#18181B',
+        'light-error': '#52525B',
+        'light-on-error': '#FFFFFF',
+        'light-background': '#FFFFFF',
+        'light-on-background': '#141416',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#F4F4F5',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FAFAFA',
+        'light-surface-container': '#F4F4F5',
+        'light-surface-container-high': '#E4E4E7',
+        'light-surface-container-highest': '#D4D4D8',
+        'light-on-surface': '#141416',
+        'light-on-surface-variant': '#52525B',
+        'light-outline': '#71717A',
+        'light-outline-variant': '#E4E4E7',
+        'dark-primary': '#FFFFFF',
+        'dark-on-primary': '#0E0E10',
+        'dark-primary-container': '#27272A',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#D4D4D8',
+        'dark-on-secondary': '#141416',
+        'dark-secondary-container': '#1E1E22',
+        'dark-on-secondary-container': '#E4E4E7',
+        'dark-error': '#D4D4D8',
+        'dark-on-error': '#141416',
+        'dark-background': '#0E0E10',
+        'dark-on-background': '#FFFFFF',
+        'dark-surface': '#0E0E10',
+        'dark-surface-dim': '#09090B',
+        'dark-surface-bright': '#27272A',
+        'dark-surface-container-lowest': '#09090B',
+        'dark-surface-container-low': '#141417',
+        'dark-surface-container': '#1A1A1E',
+        'dark-surface-container-high': '#222227',
+        'dark-surface-container-highest': '#2C2C32',
+        'dark-on-surface': '#FFFFFF',
+        'dark-on-surface-variant': '#A1A1AA',
+        'dark-outline': '#71717A',
+        'dark-outline-variant': '#2A2A2E',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin': '24px',
+        'page-margin-desktop': '48px',
+      },
+      fontFamily: {
+        'display': ['"Noto Sans SC"', 'sans-serif'],
+        'latin': ['"Microsoft YaHei"', '"微软雅黑"', 'sans-serif'],
+        'headline': ['"Noto Sans SC"', 'sans-serif'],
+        'title': ['"Noto Sans SC"', 'sans-serif'],
+        'body': ['"Noto Sans SC"', 'sans-serif'],
+        'label': ['"Noto Sans SC"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '68px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'latin-lg': ['52px', { lineHeight: '60px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'latin-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg': ['36px', { lineHeight: '46px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'media-hover': '350ms',
+        'panel-enter': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'media-hover': '0ms',
+        'panel-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'media-hover': 'cubic-bezier(0.2, 0, 0, 1)',
+        'panel-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <style>
+    [hidden] { display: none !important; }
+    .typing-cursor {
+      display: inline-block;
+      width: 2px;
+      height: 1em;
+      margin-left: 3px;
+      vertical-align: -0.12em;
+      background-color: currentColor;
+      animation: typing-blink 0.85s steps(2, start) infinite;
+    }
+    @keyframes typing-blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    .scroll-rule {
+      transform: scaleX(0);
+      transform-origin: left center;
+      transition: transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .scroll-rule.is-visible {
+      transform: scaleX(1);
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+      .typing-cursor { display: none !important; }
+      .scroll-rule {
+        transform: scaleX(1) !important;
+      }
+    }
+  </style>
+</head>
+<body class="min-w-[375px] bg-light-surface dark:bg-dark-surface-dim text-light-on-surface dark:text-dark-on-surface font-latin antialiased selection:bg-dark-primary selection:text-dark-on-primary">
+  <div class="min-h-screen min-w-[375px] flex flex-col">
+
+    <!-- 固定顶部透明渐变导航（与 Work 首页及 Production 一致） -->
+    <header class="fixed top-0 left-0 z-40 w-full min-w-[375px] h-[64px] sm:h-[88px] px-4 sm:px-[30px] flex items-center justify-between gap-2 bg-gradient-to-b from-dark-surface-dim/80 to-transparent">
+      <a href="../xlstudio-home-desktop/XLstudioHomeDesktop.html" class="font-latin text-[17px] sm:text-[19px] font-bold tracking-tighter text-dark-primary whitespace-nowrap shrink-0" data-design-text-token="title-lg">
+        XLstudio
+      </a>
+
+      <nav aria-label="Main navigation" class="flex items-center gap-1 sm:gap-[8px] shrink-0">
+        <a href="../xlstudio-home-desktop/XLstudioHomeDesktop.html" data-nav-link="work" aria-current="page" class="font-latin text-[11px] sm:text-[12px] whitespace-nowrap text-dark-primary bg-dark-surface-container-high px-2.5 sm:px-[15px] py-1 sm:py-[5px] rounded-full transition-colors duration-state-change">
+          Work
+        </a>
+        <a href="../xlstudio-production/XLstudioProduction.html" data-nav-link="production" class="font-latin text-[11px] sm:text-[12px] whitespace-nowrap text-dark-secondary hover:bg-dark-primary/15 px-2.5 sm:px-[15px] py-1 sm:py-[5px] rounded-full transition-colors duration-state-change">
+          Production
+        </a>
+        <a href="../xlstudio-about/XLstudioAbout.html" data-nav-link="about" class="font-latin text-[11px] sm:text-[12px] whitespace-nowrap text-dark-secondary hover:bg-dark-primary/15 px-2.5 sm:px-[15px] py-1 sm:py-[5px] rounded-full transition-colors duration-state-change">
+          About
+        </a>
+        <a href="#contact" data-nav-link="contact" class="font-latin text-[11px] sm:text-[12px] whitespace-nowrap text-dark-primary border border-dark-primary/80 hover:bg-dark-primary hover:text-dark-on-primary px-2.5 sm:px-[15px] py-1 sm:py-[5px] rounded-full transition-colors duration-state-change">
+          Contact
+        </a>
+      </nav>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- 1. 全宽首屏项目主视觉图（占满页面宽度与首屏第一眼视觉） -->
+      <section aria-label="Project hero media" class="w-full">
+        <div class="w-full h-[76vh] min-h-[440px] sm:h-[88vh] overflow-hidden bg-dark-surface-container-low">
+          <img id="hero-image" src="https://lh3.googleusercontent.com/aida/ALJJyrCg91v1ylwPmIYAKdmHFdKz0EPtXBSSJFZFARnNX4k774Y8nxwvkKioFOCY571B0jcdadZNf14cU06DXafzOa6ODNA2bB7xZ2P9Q0bF5QPYQASMMe7AkptZnY8Tr3gdWW8YnHvIzQF4PQS_J3OgqR_mm0UfHmH94R5xdQ8xumHBLgU-2pdZKMALn799r2RM5yumKOmeIRC0xHV0AohtUL_uoFRF7nreuY20N3uZKypb4Mg92uab174azKm4YYyi" alt="MONOLITH TEA — Brand Identity System" class="w-full h-full object-cover" data-stitch-original-src="ee8fc3015b9f7f93===../../images/work_brand_identity.jpg">
+        </div>
+      </section>
+
+      <!-- 2. 项目说明（标题 + 左右排布：左侧名称/类别/地点/时间层级，右侧产品介绍） -->
+      <section aria-label="Project overview" class="px-4 sm:px-[30px] pt-[56px] sm:pt-[88px] pb-[64px] sm:pb-[96px]">
+        <h1 id="project-title" class="font-latin text-[32px] sm:text-[48px] lg:text-[56px] font-bold leading-tight tracking-tight text-dark-primary mb-8 sm:mb-12" data-design-text-token="latin-lg">
+          MONOLITH TEA
+        </h1>
+
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-12">
+          <!-- 左侧：类别、地点、时间，呈现清晰层级（桌面端底部与右侧描述底边对齐） -->
+          <div class="md:col-span-4 flex flex-col gap-5 md:justify-between md:h-full">
+            <div class="flex flex-col gap-1">
+              <span id="meta-scope" class="font-latin text-[15px] sm:text-[16px] font-medium leading-snug text-dark-primary" data-design-text-token="title-md">
+                Brand identity
+              </span>
+              <span id="meta-deliverables" class="font-latin text-[15px] sm:text-[16px] font-medium leading-snug text-dark-primary" data-design-text-token="title-md">
+                Packaging System
+              </span>
+            </div>
+            <div class="flex flex-col gap-1">
+              <span id="meta-location" class="font-latin text-[14px] sm:text-[15px] leading-snug text-dark-on-surface-variant" data-design-text-token="body-sm">
+                Shanghai
+              </span>
+              <span id="meta-year" class="font-latin text-[14px] sm:text-[15px] leading-snug text-dark-on-surface-variant tabular-nums" data-design-text-token="body-sm">
+                2026
+              </span>
+            </div>
+          </div>
+
+          <!-- 右侧：产品介绍正文 -->
+          <div id="project-narrative" class="md:col-span-8 flex flex-col gap-5 max-w-3xl">
+            <p id="project-summary" class="font-latin text-[15px] sm:text-[16px] leading-relaxed text-dark-primary text-pretty" data-design-text-token="body-md">
+              Complete monochrome packaging and visual identity system for Monolith Tea House, a contemporary tea and object house in Shanghai.
+            </p>
+            <p id="narrative-p1" class="font-latin text-[15px] sm:text-[16px] leading-relaxed text-dark-secondary text-pretty" data-design-text-token="body-md">
+              Rather than relying on ornate botanical illustration, the identity strips tea packaging down to architectural proportion and surface contrast. Uncoated charcoal board meets raw cotton inserts, allowing light and shadow to reveal the blind-debossed wordmark.
+            </p>
+            <p id="narrative-p2" class="font-latin text-[15px] sm:text-[16px] leading-relaxed text-dark-secondary text-pretty" data-design-text-token="body-md">
+              Every secondary label follows a strict typographic grid in Space Grotesk, pairing harvest elevation, roast profile, and batch numbers in tabular numerals so all twelve SKUs read as a unified archival collection.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. 项目的其他展示图片（两列均分页面，图片间小间距，两侧留出页面边距） -->
+      <section aria-label="Project gallery" class="px-4 sm:px-[30px] pb-[96px] sm:pb-[140px]">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4">
+          <div class="w-full aspect-[4/3] overflow-hidden bg-dark-surface-container-low">
+            <img id="detail-image-1" src="https://lh3.googleusercontent.com/aida/ALJJyrBeeDYVtv0LyqCw0zj03uYvgGhISEmsomCA87Y_wREAobcxCq8zHg1hJEdiPrZVb3PV1T8IKriJcwdISerCQM0O7Hz0pQHddOHd1qBAT8czlxGvRvSP0MryN0wIddzDfGo2S3QArU7bSgFFCgOwP7LYRTiyEUo-vIFsv4WIEDrAdbscVPOJnouoh6TOAdIdD9b_NObzS5_FNEDNs7jg9LmkMeAM18oQTMnzEhYUb06IgBJtYSprbehk7yhdO3RC_RgVRaDi" alt="MONOLITH TEA — Blind-Debossed Canister &amp; Cotton Seal" class="w-full h-full object-cover" data-stitch-original-src="86c312d0bebec082===../../images/detail_monolith_packaging.jpg">
+          </div>
+          <div class="w-full aspect-[4/3] overflow-hidden bg-dark-surface-container-low">
+            <img id="detail-image-2" src="https://lh3.googleusercontent.com/aida/ALJJyrCKUYOpDzaHOOxvAVW4dZUg2UYjnI34xUPjqT0FNc-J9s7AQZ0ZusoJoHuhFZp84-ss-Iv2MaKb54PGLy4QL3XZt0j-zY9q3sbzLakOJHpOOHATUxsId-ZKNgbrfLx0PxzzOiIYQ5fUN9R8uGauqN_h3rim-sEwhwrUWAgFJXWqpjUPj9wSND-9C_OUNH1lsworqVGY_tIZGE6skFXDP4oaJ2fmCvEJZorNfYtm4ikfEPXOzGHATSnljL7_Pck" alt="MONOLITH TEA — Anodized Aluminum &amp; Paper Swatch Study" class="w-full h-full object-cover" data-stitch-original-src="f047ed80a5f81556===../../images/prod_kinetic_object.jpg">
+          </div>
+          <div class="w-full aspect-[4/3] overflow-hidden bg-dark-surface-container-low">
+            <img id="detail-image-3" src="https://lh3.googleusercontent.com/aida/ALJJyrBNgh-xkLmg9fjUtND6JwyvtADSx3Dqz03twIn5a89jofHDgInGjvOsUpJGCZWUy44MxRvReRiK4aErOARn72ZRKp0BRgORJDncY5PRUW1jRpNxWpx1NypvoUna-bsugZ0zsuW8oIwN1anYvdwqqt8-QGWl0SDaFeG5DoPWdwj0IjQvG-O_GrWpSpCm0HC0TgeGnlOKaqWN_ZbGy7rbCchL6LtZw_Po_5ilqcKB0rN2_tgKmRZGUQvz7AbXP9RvB_c" alt="MONOLITH TEA — Shanghai Flagship Pop-up Tasting Counter" class="w-full h-full object-cover" data-stitch-original-src="7e8af3e20e75cc67===../../images/detail_monolith_space.jpg">
+          </div>
+          <div class="w-full aspect-[4/3] overflow-hidden bg-dark-surface-container-low">
+            <img id="detail-image-4" src="https://lh3.googleusercontent.com/aida/ALJJyrBi2L_QRS_Zg3kytNT7ojDmlScCmw-wsJ8sTJqRPGI-WT6CTce09HLC5XVWvMc4Db7rXNNHXulrbr8l9H_a2gVWEdDvMIv8sC30U_Qg5oS-6hcvD5VcSrWx03ZlUt6lzx54QpCj41xAVwR73Dtx6_nSAKgfIf1Lmz275YcabU0g8bCitA5iD7imR-aLj7SFX2CQqD4QoqpM8b8-KokFcoY_9oR9WOG0MqUha20BUmXUb05kSsIYQ74YBJ3Incc" alt="MONOLITH TEA — Spatial Display &amp; Object Study" class="w-full h-full object-cover" data-stitch-original-src="aacf52d3714018a6===../../images/prod_spatial_model.jpg">
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. 底部粗白色实线分隔：Next project -->
+      <section aria-label="Next project" class="mx-4 sm:mx-[30px] pt-2 pb-[96px] sm:pb-[160px]">
+        <div class="scroll-rule w-full h-[2px] bg-dark-primary" aria-hidden="true"></div>
+        <div class="pt-[24px]">
+          <button id="next-project-btn" type="button" class="w-full flex flex-nowrap items-end justify-between gap-4 text-left font-latin text-[20px] sm:text-[34px] lg:text-[40px] leading-none tracking-tight text-dark-primary hover:text-dark-on-surface-variant transition-colors duration-state-change">
+            <span class="whitespace-nowrap">Next project →</span>
+            <span id="next-project-title" class="text-right text-dark-on-surface-variant whitespace-nowrap">VOID MONOGRAPH</span>
+          </button>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 底部联系区（与 Work 首页及 Production 完全一致） -->
+    <footer id="contact" class="mx-4 sm:mx-[30px] pt-2 pb-0 text-[12px]">
+      <div class="scroll-rule w-full h-[2px] bg-dark-primary" aria-hidden="true"></div>
+      <div class="flex flex-nowrap justify-between items-end gap-4 pt-[24px]">
+        <a href="../xlstudio-home-desktop/XLstudioHomeDesktop.html" class="font-latin whitespace-nowrap text-[20px] sm:text-[34px] lg:text-[40px] leading-none tracking-tight text-dark-primary hover:text-dark-on-surface-variant transition-colors duration-state-change">
+          Get in touch →
+        </a>
+        <button id="copy-email-btn" type="button" class="font-latin whitespace-nowrap text-[20px] sm:text-[34px] lg:text-[40px] leading-none tracking-tight text-dark-primary underline underline-offset-8 decoration-1 hover:text-dark-on-surface-variant transition-colors duration-state-change">
+          <span id="copy-email-label">hi@xlstudio.design</span>
+        </button>
+      </div>
+    </footer>
+
+    <!-- 页面底部版权与社交栏（与上方联系区保持固定间距） -->
+    <div class="w-full min-w-[375px] px-4 sm:px-[30px] pt-[96px] sm:pt-[160px] pb-[24px] flex justify-between items-end gap-4 text-dark-primary text-[16px] sm:text-[28px] leading-none">
+      <span class="font-latin whitespace-nowrap">© XLstudio 2026</span>
+      <div class="flex items-end gap-4 sm:gap-[24px] shrink-0">
+        <a href="#top" class="font-latin whitespace-nowrap text-dark-primary hover:text-dark-on-surface-variant transition-colors duration-state-change">Instagram</a>
+        <a href="#contact" class="font-latin whitespace-nowrap text-dark-primary hover:text-dark-on-surface-variant transition-colors duration-state-change">Get in touch</a>
+      </div>
+    </div>
+
+  </div>
+
+  <script data-stitch-original-script="ee8fc3015b9f7f93===../../images/work_brand_identity.jpg|||86c312d0bebec082===../../images/detail_monolith_packaging.jpg|||f047ed80a5f81556===../../images/prod_kinetic_object.jpg|||7e8af3e20e75cc67===../../images/detail_monolith_space.jpg|||aacf52d3714018a6===../../images/prod_spatial_model.jpg|||75090cff000dab8a===../../images/work_print_editorial.jpg|||aacf52d3714018a6===../../images/prod_spatial_model.jpg|||ee8fc3015b9f7f93===../../images/work_brand_identity.jpg|||7e8af3e20e75cc67===../../images/detail_monolith_space.jpg|||86c312d0bebec082===../../images/detail_monolith_packaging.jpg|||2a271735d55dd20b===../../images/work_ad_campaign.jpg|||7e8af3e20e75cc67===../../images/detail_monolith_space.jpg|||f047ed80a5f81556===../../images/prod_kinetic_object.jpg|||336d89dfc4997d9f===../../images/work_visual_system.jpg|||aacf52d3714018a6===../../images/prod_spatial_model.jpg|||336d89dfc4997d9f===../../images/work_visual_system.jpg|||86c312d0bebec082===../../images/detail_monolith_packaging.jpg|||aacf52d3714018a6===../../images/prod_spatial_model.jpg|||75090cff000dab8a===../../images/work_print_editorial.jpg|||f047ed80a5f81556===../../images/prod_kinetic_object.jpg">
+    (function () {
+      var projects = [
+        {
+          id: 'monolith-tea',
+          title: 'MONOLITH TEA',
+          scope: 'Brand identity',
+          deliverables: 'Packaging System',
+          location: 'Shanghai',
+          year: '2026',
+          summary: 'Complete monochrome packaging and visual identity system for Monolith Tea House, a contemporary tea and object house in Shanghai.',
+          p1: 'Rather than relying on ornate botanical illustration, the identity strips tea packaging down to architectural proportion and surface contrast. Uncoated charcoal board meets raw cotton inserts, allowing light and shadow to reveal the blind-debossed wordmark.',
+          p2: 'Every secondary label follows a strict typographic grid in Space Grotesk, pairing harvest elevation, roast profile, and batch numbers in tabular numerals so all twelve SKUs read as a unified archival collection.',
+          hero: 'https://lh3.googleusercontent.com/aida/ALJJyrCg91v1ylwPmIYAKdmHFdKz0EPtXBSSJFZFARnNX4k774Y8nxwvkKioFOCY571B0jcdadZNf14cU06DXafzOa6ODNA2bB7xZ2P9Q0bF5QPYQASMMe7AkptZnY8Tr3gdWW8YnHvIzQF4PQS_J3OgqR_mm0UfHmH94R5xdQ8xumHBLgU-2pdZKMALn799r2RM5yumKOmeIRC0xHV0AohtUL_uoFRF7nreuY20N3uZKypb4Mg92uab174azKm4YYyi',
+          d1: 'https://lh3.googleusercontent.com/aida/ALJJyrBeeDYVtv0LyqCw0zj03uYvgGhISEmsomCA87Y_wREAobcxCq8zHg1hJEdiPrZVb3PV1T8IKriJcwdISerCQM0O7Hz0pQHddOHd1qBAT8czlxGvRvSP0MryN0wIddzDfGo2S3QArU7bSgFFCgOwP7LYRTiyEUo-vIFsv4WIEDrAdbscVPOJnouoh6TOAdIdD9b_NObzS5_FNEDNs7jg9LmkMeAM18oQTMnzEhYUb06IgBJtYSprbehk7yhdO3RC_RgVRaDi',
+          d2: 'https://lh3.googleusercontent.com/aida/ALJJyrCKUYOpDzaHOOxvAVW4dZUg2UYjnI34xUPjqT0FNc-J9s7AQZ0ZusoJoHuhFZp84-ss-Iv2MaKb54PGLy4QL3XZt0j-zY9q3sbzLakOJHpOOHATUxsId-ZKNgbrfLx0PxzzOiIYQ5fUN9R8uGauqN_h3rim-sEwhwrUWAgFJXWqpjUPj9wSND-9C_OUNH1lsworqVGY_tIZGE6skFXDP4oaJ2fmCvEJZorNfYtm4ikfEPXOzGHATSnljL7_Pck',
+          d3: 'https://lh3.googleusercontent.com/aida/ALJJyrBNgh-xkLmg9fjUtND6JwyvtADSx3Dqz03twIn5a89jofHDgInGjvOsUpJGCZWUy44MxRvReRiK4aErOARn72ZRKp0BRgORJDncY5PRUW1jRpNxWpx1NypvoUna-bsugZ0zsuW8oIwN1anYvdwqqt8-QGWl0SDaFeG5DoPWdwj0IjQvG-O_GrWpSpCm0HC0TgeGnlOKaqWN_ZbGy7rbCchL6LtZw_Po_5ilqcKB0rN2_tgKmRZGUQvz7AbXP9RvB_c',
+          d4: 'https://lh3.googleusercontent.com/aida/ALJJyrBi2L_QRS_Zg3kytNT7ojDmlScCmw-wsJ8sTJqRPGI-WT6CTce09HLC5XVWvMc4Db7rXNNHXulrbr8l9H_a2gVWEdDvMIv8sC30U_Qg5oS-6hcvD5VcSrWx03ZlUt6lzx54QpCj41xAVwR73Dtx6_nSAKgfIf1Lmz275YcabU0g8bCitA5iD7imR-aLj7SFX2CQqD4QoqpM8b8-KokFcoY_9oR9WOG0MqUha20BUmXUb05kSsIYQ74YBJ3Incc',
+          nextTitle: 'VOID MONOGRAPH'
+        },
+        {
+          id: 'void-monograph',
+          title: 'VOID MONOGRAPH',
+          scope: 'Art Direction',
+          deliverables: 'Wayfinding & Editorial',
+          location: 'Shenzhen',
+          year: '2025',
+          summary: 'Exhibition visual direction, spatial wayfinding, and a 240-page bilingual exhibition catalogue for the Shenzhen Architecture Biennale.',
+          p1: 'Designed as an architectural object in its own right, the monograph balances exposed Smyth-sewn signatures with dense technical drawings printed on uncoated Munken stock.',
+          p2: 'Wayfinding monoliths across the concrete pavilion mirror the book’s margin ratios, creating seamless continuity between print typography and physical space.',
+          hero: 'https://lh3.googleusercontent.com/aida/ALJJyrAsY1rMmfIxS_jijLZAQyTWH7IZ7iETgAOmIM86wVq69Pw1AqXEm-CzdEx_f-Zq8gkzIZQPnDBg5NfEls2Ri35-KEGTDn8yUhY-1PhZIeEu-9G5L8qjPh4G2cuieIhiFUp53R_x689gHbrqYaRg3yM-jRG9D4cCudfPcHXwA3JRS8pRRgTrlzj7E-Dzi_XVKGMe-EiQFG_VoLy02-s_hyZkQph7a4BZ3IH4zwvXiU3F-dtRK8mPk71Mb-0fU9ZV-A',
+          d1: 'https://lh3.googleusercontent.com/aida/ALJJyrBi2L_QRS_Zg3kytNT7ojDmlScCmw-wsJ8sTJqRPGI-WT6CTce09HLC5XVWvMc4Db7rXNNHXulrbr8l9H_a2gVWEdDvMIv8sC30U_Qg5oS-6hcvD5VcSrWx03ZlUt6lzx54QpCj41xAVwR73Dtx6_nSAKgfIf1Lmz275YcabU0g8bCitA5iD7imR-aLj7SFX2CQqD4QoqpM8b8-KokFcoY_9oR9WOG0MqUha20BUmXUb05kSsIYQ74YBJ3Incc',
+          d2: 'https://lh3.googleusercontent.com/aida/ALJJyrCg91v1ylwPmIYAKdmHFdKz0EPtXBSSJFZFARnNX4k774Y8nxwvkKioFOCY571B0jcdadZNf14cU06DXafzOa6ODNA2bB7xZ2P9Q0bF5QPYQASMMe7AkptZnY8Tr3gdWW8YnHvIzQF4PQS_J3OgqR_mm0UfHmH94R5xdQ8xumHBLgU-2pdZKMALn799r2RM5yumKOmeIRC0xHV0AohtUL_uoFRF7nreuY20N3uZKypb4Mg92uab174azKm4YYyi',
+          d3: 'https://lh3.googleusercontent.com/aida/ALJJyrBNgh-xkLmg9fjUtND6JwyvtADSx3Dqz03twIn5a89jofHDgInGjvOsUpJGCZWUy44MxRvReRiK4aErOARn72ZRKp0BRgORJDncY5PRUW1jRpNxWpx1NypvoUna-bsugZ0zsuW8oIwN1anYvdwqqt8-QGWl0SDaFeG5DoPWdwj0IjQvG-O_GrWpSpCm0HC0TgeGnlOKaqWN_ZbGy7rbCchL6LtZw_Po_5ilqcKB0rN2_tgKmRZGUQvz7AbXP9RvB_c',
+          d4: 'https://lh3.googleusercontent.com/aida/ALJJyrBeeDYVtv0LyqCw0zj03uYvgGhISEmsomCA87Y_wREAobcxCq8zHg1hJEdiPrZVb3PV1T8IKriJcwdISerCQM0O7Hz0pQHddOHd1qBAT8czlxGvRvSP0MryN0wIddzDfGo2S3QArU7bSgFFCgOwP7LYRTiyEUo-vIFsv4WIEDrAdbscVPOJnouoh6TOAdIdD9b_NObzS5_FNEDNs7jg9LmkMeAM18oQTMnzEhYUb06IgBJtYSprbehk7yhdO3RC_RgVRaDi',
+          nextTitle: 'KINETIC'
+        },
+        {
+          id: 'brutal-campaign',
+          title: 'KINETIC',
+          scope: 'Creative Direction',
+          deliverables: 'Outdoor & Motion KV',
+          location: 'Tokyo',
+          year: '2025',
+          summary: 'High-contrast monochrome outdoor campaign across dense urban intersections, pairing silver-gelatin photography with bold typographic hierarchy.',
+          p1: 'Shot on medium-format silver-gelatin film, the campaign cuts through saturated city signage by committing exclusively to stark black-and-white contrast and oversized Swiss typography.',
+          p2: 'Motion adaptations run across Shibuya and Shinjuku LED facades at synchronized 60fps intervals, turning structural transit corridors into a kinetic gallery.',
+          hero: 'https://lh3.googleusercontent.com/aida/ALJJyrCLos2c2fvYzcU4ysL-7W8r6MM1TSxhFiJJLqmfOw9BgUhYZttPwR5U9L0AVM0VSUAuKFAcIXOxbOvXw5phzXYOSneGxstB2Vntqc4CKGHtg1hk1BzuZk_X1whVK6LOUAWUlx-8bmv3jKKyhrZFbUMLY79XsRSqrQ7f_8lV4hpUIJ9TbOKNfD8DMjUntU-_wjYwGVbA_jFl-Y4t0zAqJX91hVZzhH19nkh1MUEYEAb-FnssHSa5G1llakc',
+          d1: 'https://lh3.googleusercontent.com/aida/ALJJyrBNgh-xkLmg9fjUtND6JwyvtADSx3Dqz03twIn5a89jofHDgInGjvOsUpJGCZWUy44MxRvReRiK4aErOARn72ZRKp0BRgORJDncY5PRUW1jRpNxWpx1NypvoUna-bsugZ0zsuW8oIwN1anYvdwqqt8-QGWl0SDaFeG5DoPWdwj0IjQvG-O_GrWpSpCm0HC0TgeGnlOKaqWN_ZbGy7rbCchL6LtZw_Po_5ilqcKB0rN2_tgKmRZGUQvz7AbXP9RvB_c',
+          d2: 'https://lh3.googleusercontent.com/aida/ALJJyrCKUYOpDzaHOOxvAVW4dZUg2UYjnI34xUPjqT0FNc-J9s7AQZ0ZusoJoHuhFZp84-ss-Iv2MaKb54PGLy4QL3XZt0j-zY9q3sbzLakOJHpOOHATUxsId-ZKNgbrfLx0PxzzOiIYQ5fUN9R8uGauqN_h3rim-sEwhwrUWAgFJXWqpjUPj9wSND-9C_OUNH1lsworqVGY_tIZGE6skFXDP4oaJ2fmCvEJZorNfYtm4ikfEPXOzGHATSnljL7_Pck',
+          d3: 'https://lh3.googleusercontent.com/aida/ALJJyrAIb0ZZqVHP1nmVT6s45xhsJjJdzRZofQXnnRw2gFTrmNggWK2_bk6cZJrd2f1C3D6PyQUXHjAcezQG3eWiPH5r77RaFtSp6gkzjJP9cBRc6YHtD2nY6MPxqNuve4BDdN7Hdtf-d3tUKImrqodQB1F_qIA2228eZeiXrmt3_a2zimSgU1UHMbsLnTlA5-bxQq-t6_rv1_JozHrJ_i3FKi_2X_YirObZoRWyjBmMSnbcNAVN_cwiFDcNvz-qAic',
+          d4: 'https://lh3.googleusercontent.com/aida/ALJJyrBi2L_QRS_Zg3kytNT7ojDmlScCmw-wsJ8sTJqRPGI-WT6CTce09HLC5XVWvMc4Db7rXNNHXulrbr8l9H_a2gVWEdDvMIv8sC30U_Qg5oS-6hcvD5VcSrWx03ZlUt6lzx54QpCj41xAVwR73Dtx6_nSAKgfIf1Lmz275YcabU0g8bCitA5iD7imR-aLj7SFX2CQqD4QoqpM8b8-KokFcoY_9oR9WOG0MqUha20BUmXUb05kSsIYQ74YBJ3Incc',
+          nextTitle: 'SOUND MUSEUM'
+        },
+        {
+          id: 'atelier-posters',
+          title: 'SOUND MUSEUM',
+          scope: 'Visual Identity',
+          deliverables: 'Poster Series',
+          location: 'Beijing',
+          year: '2024',
+          summary: 'Annual graphic identity for an independent sound art museum, unifying six seasonal exhibitions through geometric acoustic abstraction.',
+          p1: 'Each exhibition’s acoustic frequency signature is translated into a strict black-and-white geometric composition, hand-pulled in two-pass matte ink on archival rag paper.',
+          p2: 'Together, the six posters form a continuous horizontal score across the museum’s concrete atrium wall.',
+          hero: 'https://lh3.googleusercontent.com/aida/ALJJyrAIb0ZZqVHP1nmVT6s45xhsJjJdzRZofQXnnRw2gFTrmNggWK2_bk6cZJrd2f1C3D6PyQUXHjAcezQG3eWiPH5r77RaFtSp6gkzjJP9cBRc6YHtD2nY6MPxqNuve4BDdN7Hdtf-d3tUKImrqodQB1F_qIA2228eZeiXrmt3_a2zimSgU1UHMbsLnTlA5-bxQq-t6_rv1_JozHrJ_i3FKi_2X_YirObZoRWyjBmMSnbcNAVN_cwiFDcNvz-qAic',
+          d1: 'https://lh3.googleusercontent.com/aida/ALJJyrBeeDYVtv0LyqCw0zj03uYvgGhISEmsomCA87Y_wREAobcxCq8zHg1hJEdiPrZVb3PV1T8IKriJcwdISerCQM0O7Hz0pQHddOHd1qBAT8czlxGvRvSP0MryN0wIddzDfGo2S3QArU7bSgFFCgOwP7LYRTiyEUo-vIFsv4WIEDrAdbscVPOJnouoh6TOAdIdD9b_NObzS5_FNEDNs7jg9LmkMeAM18oQTMnzEhYUb06IgBJtYSprbehk7yhdO3RC_RgVRaDi',
+          d2: 'https://lh3.googleusercontent.com/aida/ALJJyrBi2L_QRS_Zg3kytNT7ojDmlScCmw-wsJ8sTJqRPGI-WT6CTce09HLC5XVWvMc4Db7rXNNHXulrbr8l9H_a2gVWEdDvMIv8sC30U_Qg5oS-6hcvD5VcSrWx03ZlUt6lzx54QpCj41xAVwR73Dtx6_nSAKgfIf1Lmz275YcabU0g8bCitA5iD7imR-aLj7SFX2CQqD4QoqpM8b8-KokFcoY_9oR9WOG0MqUha20BUmXUb05kSsIYQ74YBJ3Incc',
+          d3: 'https://lh3.googleusercontent.com/aida/ALJJyrAsY1rMmfIxS_jijLZAQyTWH7IZ7iETgAOmIM86wVq69Pw1AqXEm-CzdEx_f-Zq8gkzIZQPnDBg5NfEls2Ri35-KEGTDn8yUhY-1PhZIeEu-9G5L8qjPh4G2cuieIhiFUp53R_x689gHbrqYaRg3yM-jRG9D4cCudfPcHXwA3JRS8pRRgTrlzj7E-Dzi_XVKGMe-EiQFG_VoLy02-s_hyZkQph7a4BZ3IH4zwvXiU3F-dtRK8mPk71Mb-0fU9ZV-A',
+          d4: 'https://lh3.googleusercontent.com/aida/ALJJyrCKUYOpDzaHOOxvAVW4dZUg2UYjnI34xUPjqT0FNc-J9s7AQZ0ZusoJoHuhFZp84-ss-Iv2MaKb54PGLy4QL3XZt0j-zY9q3sbzLakOJHpOOHATUxsId-ZKNgbrfLx0PxzzOiIYQ5fUN9R8uGauqN_h3rim-sEwhwrUWAgFJXWqpjUPj9wSND-9C_OUNH1lsworqVGY_tIZGE6skFXDP4oaJ2fmCvEJZorNfYtm4ikfEPXOzGHATSnljL7_Pck',
+          nextTitle: 'MONOLITH TEA'
+        }
+      ];
+
+      var currentIndex = 0;
+      try {
+        var params = new URLSearchParams(window.location.search);
+        var pid = params.get('project');
+        if (pid) {
+          for (var i = 0; i < projects.length; i++) {
+            if (projects[i].id === pid) {
+              currentIndex = i;
+              break;
+            }
+          }
+        }
+      } catch (e) {}
+
+      function renderProject(idx) {
+        var p = projects[idx];
+        document.getElementById('project-title').textContent = p.title;
+        document.getElementById('meta-scope').textContent = p.scope;
+        document.getElementById('meta-deliverables').textContent = p.deliverables;
+        document.getElementById('meta-location').textContent = p.location;
+        document.getElementById('meta-year').textContent = p.year;
+        document.getElementById('project-summary').textContent = p.summary;
+        document.getElementById('narrative-p1').textContent = p.p1;
+        document.getElementById('narrative-p2').textContent = p.p2;
+        var heroImg = document.getElementById('hero-image');
+        heroImg.src = p.hero;
+        heroImg.alt = p.title;
+        document.getElementById('detail-image-1').src = p.d1;
+        document.getElementById('detail-image-2').src = p.d2;
+        document.getElementById('detail-image-3').src = p.d3;
+        document.getElementById('detail-image-4').src = p.d4;
+        document.getElementById('next-project-title').textContent = p.nextTitle;
+      }
+
+      var typingTimer = null;
+      var narrativeObserver = null;
+      function scheduleNarrativeTypewriter(texts) {
+        if (typingTimer) {
+          clearTimeout(typingTimer);
+          typingTimer = null;
+        }
+        if (narrativeObserver) {
+          narrativeObserver.disconnect();
+          narrativeObserver = null;
+        }
+
+        var container = document.getElementById('project-narrative');
+        var nodes = [
+          document.getElementById('project-summary'),
+          document.getElementById('narrative-p1'),
+          document.getElementById('narrative-p2')
+        ];
+        if (!container || nodes.some(function (n) { return !n; })) return;
+
+        for (var i = 0; i < nodes.length; i++) {
+          nodes[i].textContent = texts[i];
+        }
+
+        if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+          container.style.minHeight = '';
+          return;
+        }
+
+        container.style.minHeight = '';
+        var reservedHeight = container.offsetHeight;
+        if (reservedHeight > 0) {
+          container.style.minHeight = reservedHeight + 'px';
+        }
+
+        for (var j = 0; j < nodes.length; j++) {
+          nodes[j].textContent = '';
+        }
+
+        var cursor = document.createElement('span');
+        cursor.className = 'typing-cursor';
+        cursor.setAttribute('aria-hidden', 'true');
+        nodes[0].appendChild(cursor);
+
+        var started = false;
+        function startTyping() {
+          if (started) return;
+          started = true;
+          var pIdx = 0;
+          var charIdx = 0;
+
+          function step() {
+            if (pIdx >= nodes.length) {
+              if (cursor.parentNode) cursor.parentNode.removeChild(cursor);
+              container.style.minHeight = '';
+              typingTimer = null;
+              return;
+            }
+            var full = texts[pIdx];
+            var el = nodes[pIdx];
+            charIdx = Math.min(full.length, charIdx + 2);
+            el.textContent = full.slice(0, charIdx);
+            el.appendChild(cursor);
+
+            if (charIdx >= full.length) {
+              pIdx += 1;
+              charIdx = 0;
+              typingTimer = setTimeout(step, 120);
+            } else {
+              typingTimer = setTimeout(step, 18);
+            }
+          }
+
+          step();
+        }
+
+        if ('IntersectionObserver' in window) {
+          narrativeObserver = new IntersectionObserver(function (entries) {
+            for (var k = 0; k < entries.length; k++) {
+              if (entries[k].isIntersecting) {
+                narrativeObserver.disconnect();
+                narrativeObserver = null;
+                startTyping();
+                break;
+              }
+            }
+          }, { threshold: 0.15 });
+          narrativeObserver.observe(container);
+        } else {
+          startTyping();
+        }
+      }
+
+      if (currentIndex !== 0) {
+        renderProject(currentIndex);
+      }
+
+      var initialProject = projects[currentIndex];
+      scheduleNarrativeTypewriter([initialProject.summary, initialProject.p1, initialProject.p2]);
+
+      function observeScrollRules() {
+        var scrollRules = document.querySelectorAll('.scroll-rule');
+        if (!scrollRules.length) return;
+        if ('IntersectionObserver' in window) {
+          var ruleObserver = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('is-visible');
+                ruleObserver.unobserve(entry.target);
+              }
+            });
+          }, { threshold: 0.1 });
+          scrollRules.forEach(function (rule) {
+            rule.classList.remove('is-visible');
+            ruleObserver.observe(rule);
+          });
+        } else {
+          scrollRules.forEach(function (rule) {
+            rule.classList.add('is-visible');
+          });
+        }
+      }
+      observeScrollRules();
+
+      var nextBtn = document.getElementById('next-project-btn');
+      if (nextBtn) {
+        nextBtn.addEventListener('click', function () {
+          window.location.href = '../xlstudio-project-void-monograph/XLstudioProjectVoidMonograph.html';
+        });
+      }
+
+      var copyBtn = document.getElementById('copy-email-btn');
+      var copyLabel = document.getElementById('copy-email-label');
+      copyBtn.addEventListener('click', function () {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText('hi@xlstudio.design').catch(function () {});
+        }
+        copyLabel.textContent = 'Copied — hi@xlstudio.design';
+        setTimeout(function () {
+          copyLabel.textContent = 'hi@xlstudio.design';
+        }, 2000);
+      });
+    })();
+  </script>
+
+</body></html>

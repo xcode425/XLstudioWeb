@@ -1,0 +1,98 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-dark-primary: #ffffff;
+  --color-dark-on-primary: #0e0e10;
+  --color-dark-primary-container: #27272a;
+  --color-dark-on-primary-container: #ffffff;
+  --color-dark-secondary: #d4d4d8;
+  --color-dark-on-secondary: #141416;
+  --color-dark-secondary-container: #1e1e22;
+  --color-dark-on-secondary-container: #e4e4e7;
+  --color-dark-background: #0e0e10;
+  --color-dark-surface: #0e0e10;
+  --color-dark-surface-dim: #09090b;
+  --color-dark-surface-bright: #27272a;
+  --color-dark-surface-container-lowest: #09090b;
+  --color-dark-surface-container-low: #141417;
+  --color-dark-surface-container: #1a1a1e;
+  --color-dark-surface-container-high: #222227;
+  --color-dark-surface-container-highest: #2c2c32;
+  --color-dark-on-surface: #ffffff;
+  --color-dark-on-surface-variant: #a1a1aa;
+  --color-dark-outline: #71717a;
+  --color-dark-outline-variant: #2a2a2e;
+
+  --font-sans: "Plus Jakarta Sans", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+  --font-display: "Plus Jakarta Sans", "Noto Sans SC", sans-serif;
+
+  --transition-duration-state-change: 150ms;
+  --transition-duration-media-hover: 350ms;
+  --transition-duration-panel-enter: 240ms;
+  --transition-timing-function-media-hover: cubic-bezier(0.2, 0, 0, 1);
+}
+
+@layer base {
+  html {
+    background-color: #09090b;
+    color: #ffffff;
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: #09090b;
+    color: #ffffff;
+    font-family: var(--font-sans);
+    overflow-x: clip;
+  }
+}
+
+.scroll-rule {
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.scroll-rule.is-visible {
+  transform: scaleX(1);
+}
+
+.typing-cursor {
+  display: inline-block;
+  width: 2px;
+  height: 0.9em;
+  margin-left: 3px;
+  vertical-align: -0.08em;
+  background-color: currentColor;
+  animation: typing-blink 0.85s steps(2, start) infinite;
+}
+
+@keyframes typing-blink {
+  0%,
+  49% {
+    opacity: 1;
+  }
+  50%,
+  100% {
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .scroll-rule {
+    transform: scaleX(1) !important;
+  }
+
+  .typing-cursor {
+    display: none !important;
+  }
+}
